@@ -58,6 +58,8 @@ $$
 
 传统 AIPW 是“两步走”（先训练模型，再套公式）。DragonNet 的创新在于：**让神经网络在训练时，直接把参数“推向”满足 AIPW 的状态。**
 
+![dragonnet](https://github.com/TransformersWsz/picx-images-hosting/raw/master/image.341333.png)
+
 ### 1. 架构设计：三头怪兽
 *   **共享主干**：提取特征表示 $Z(X)$。
 *   **结果头**：输出基础预测 $Q^{nn}(1, X)$ 和 $Q^{nn}(0, X)$。
