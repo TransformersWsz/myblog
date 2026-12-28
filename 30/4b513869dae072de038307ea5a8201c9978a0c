@@ -1,0 +1,14 @@
+source/_posts/Dragonnet讲解.md
+  h_cef3a59ae90820 98
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "304b513869dae072de038307ea5a8201c9978a0c",
+  "prompts": {},
+  "humans": {
+    "h_cef3a59ae90820": {
+      "author": "weisz <weisz@base.ctripsmartdns.com>"
+    }
+  }
+}
