@@ -13,7 +13,7 @@ date: 2022-03-08 16:29:27
 - [Soochow University(2015~2019)](https://www.suda.edu.cn/)
 
 # Contact me
-- Email: <a href="mailto:antcoder@outlook.com">antcoder@outlook.com</a>
+- Email: <a href="mailto:weant@foxmail.com">weant@foxmail.com</a>
 
 # More
 - [Github](https://github.com/TransformersWsz)
