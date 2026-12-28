@@ -1,0 +1,18 @@
+source/about/index.md
+  h_cef3a59ae90820 16
+themes/keep/_config.yml
+  h_cef3a59ae90820 85
+themes/keep_bak/_config.yml
+  h_cef3a59ae90820 64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "f972e81d86186a04f917dab87f37449fda3beefe",
+  "prompts": {},
+  "humans": {
+    "h_cef3a59ae90820": {
+      "author": "weisz <weisz@base.ctripsmartdns.com>"
+    }
+  }
+}
