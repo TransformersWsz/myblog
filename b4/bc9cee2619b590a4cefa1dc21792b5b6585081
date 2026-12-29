@@ -1,0 +1,19 @@
+correct/hexo-renderer-mathjax/mathjax.html
+  s_4d82b7fd2b23a2::t_43516e7fe4e9ed 16-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.4.57-trip",
+  "base_commit_sha": "b4bc9cee2619b590a4cefa1dc21792b5b6585081",
+  "prompts": {},
+  "sessions": {
+    "s_4d82b7fd2b23a2": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6ad2f643-9048-4942-a14e-0ba72fb2df0e",
+        "model": "claude-glm-5.3-flash"
+      },
+      "human_author": "weisz <weisz@base.ctripsmartdns.com>"
+    }
+  }
+}
