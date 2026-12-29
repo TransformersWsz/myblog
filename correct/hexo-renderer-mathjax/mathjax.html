@@ -13,3 +13,11 @@
     });
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.1/MathJax.js?config=TeX-MML-AM_CHTML"></script>
+<!-- 首次加载与每次 pjax 切页后都触发一次公式排版（对已排版内容幂等）。
+     带 data-pjax 的脚本会被主题的 pjax:complete 处理器重新执行：
+     window.pjax.executeScripts(document.querySelectorAll('script[data-pjax], .pjax script')) -->
+<script data-pjax>
+    if (window.MathJax && window.MathJax.Hub) {
+        MathJax.Hub.Queue(['Typeset', MathJax.Hub]);
+    }
+</script>
